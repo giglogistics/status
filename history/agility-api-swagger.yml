@@ -1,7 +1,7 @@
 url: https://agility.giglogistics.com/swagger/v1/swagger.json
-status: up
-code: 200
-responseTime: 1624
-lastUpdated: 2026-08-30T23:04:31.795Z
+status: down
+code: 404
+responseTime: 503
+lastUpdated: 2026-12-20T01:26:33.752Z
 startTime: 2026-05-26T19:59:07.829Z
 generator: Upptime <https://github.com/upptime/upptime>
